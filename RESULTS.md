@@ -48,6 +48,7 @@ Workshop "Everyone's AI Is the Same, Until You Teach It (Part 2)" · 19 ธ.ค.
 | 6 | เทศบาล + ภาพ 23 ภาพ | Sonnet | ✅ ภาพเลือกตรงช่วงเวลา แต่คำบรรยายภาพผิด 1 ใน 4 จึงให้บรรยายจาก transcript แทน |
 | H1 | รอบ 3, 4, 6 | Haiku | ⚠️ ชื่อสะกดตาม ASR และหลุด path จึงเพิ่ม 2 กฎ |
 | H2 | รอบ 3, 4, 6 (กฎใหม่) | Haiku | Sonnet ให้ 7/10, 6/10, 6/10 |
+| Y | วิดีโอ YouTube ที่มีคำบรรยาย (ไม่ผ่าน ASR) | Claude.ai | ✅ ใช้คำบรรยายเป็น transcript ได้ (ทดสอบโดยผู้ใช้) |
 
 **ASR (VISAI OpenSpeech แบบ self-hosted, CPU):** เสียง 8–10 นาทีถอดเสร็จใน 30–35 วินาที แม่นกว่าคำบรรยายอัตโนมัติของ YouTube (เช่น ถอดปีได้ "2566" ส่วน YouTube ได้ "2516")
 

@@ -1,3 +1,5 @@
 # Test data (third-party clips, real names) and local ASR setup stay local
 /demo/
 /asr/
+# Internal project notes (hosting, usage) stay local
+/STATUS.md
